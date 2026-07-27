@@ -3,7 +3,7 @@
 const User = ({users}) => {
     const {name , email, address}=users
     const {street, suite, city, zipcode}=address
-    console.log(users)
+    // console.log(users)
     return (
         <div className="card">
             <h5>Name : {name}</h5>
